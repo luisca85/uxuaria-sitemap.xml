@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Home -->
+  <url>
+    <loc>https://uxuaria.com/</loc>
+    <lastmod>2025-09-15</lastmod>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Contacto -->
+  <url>
+    <loc>https://uxuaria.com/contacto</loc>
+    <lastmod>2025-09-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Blog general -->
+  <url>
+    <loc>https://uxuaria.com/blog</loc>
+    <lastmod>2025-09-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Artículos -->
+  <url>
+    <loc>https://uxuaria.com/6-Preguntas-y-respuestas-rápidas-para-entender-el-UX</loc>
+    <lastmod>2025-09-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://uxuaria.com/3-Cosas-que-el-Diseño-ux-puede-enseñarle-a-tu-negocio</loc>
+    <lastmod>2025-09-15</lastmod>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Versión en inglés -->
+  <url>
+    <loc>https://uxuaria.com/en</loc>
+    <lastmod>2025-09-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://uxuaria.com/contacto-en</loc>
+    <lastmod>2025-09-15</lastmod>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>
